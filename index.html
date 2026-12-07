@@ -194,7 +194,7 @@ footer div{display:flex;flex-direction:column;gap:6px}
 <div class="wrap">
 <p class="eyebrow">OUR STORY</p>
 <h2 style="font-size:clamp(30px,4vw,40px)">Baking is about the memories we make</h2>
-<p>My love for baking is rooted in family. My grandmother Stella taught me her beloved pound cake, and my grandmother Beatrice, “Momma Bea,” taught me her sweet potato pie. Papa Eddie’s egg custard pie and Grandpa Bob’s German chocolate cake keep their memories close too. These recipes are part of my family’s story, and I’m honored to share them with you.</p>
+<p>My love for baking is rooted in family. My grandmother Stella taught me her beloved pound cake, and my grandmother Beatrice, “Momma Bea,” taught me her sweet potato pie. Papa Eddie’s egg custard pie and Grandpa Robert’s German chocolate cake keep their memories close too. These recipes are part of my family’s story, and I’m honored to share them with you.</p>
 <p class="sig">With love and sweetness, Ambria</p>
 </div>
 </section>
@@ -218,29 +218,28 @@ const FORMSPREE_ID = 'mgayeqbo';
 const LEGACY = [
   {id:'stella',tag:'IN HONOR OF GRANDMA STELLA',tagline:'Her Love Lives On in Every Slice.',name:'Grandma Stella’s Pound Cake',img:'pound',
    desc:'Grandma Stella taught Ambria how to make her beloved pound cake, passing down a recipe filled with love and memories. Today Ambria keeps the tradition going and shares a little of her love with every slice.',
-   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole cake',price:null}]},
+   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole cake',price:35}]},
   {id:'bea',tag:'IN HONOR OF MOMMA BEA',tagline:'Made from Her Heart. Shared with Love.',name:'Momma Bea’s Famous Sweet Potato Pie',img:'pie',
    desc:'Grandma Beatrice, lovingly known as Momma Bea, taught Ambria how to make her famous sweet potato pie. It celebrates the warmth of family and the love that carries from one generation to the next.',
-   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole pie',price:25}]},
+   opts:[{k:'slice',label:'Slice',price:9.95},{k:'whole',label:'Whole pie',price:25}]},
   {id:'eddie',tag:'IN HONOR OF PAPA EDDIE',tagline:'A Family Favorite. A Legacy of Love.',name:'Papa Eddie’s Egg Custard Pie',img:'eddie',
    desc:'Papa Eddie made a custard pie the whole family raved about, and he taught Ambria how to make it. Every creamy slice is a sweet reminder of him and the love he shared.',
-   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole pie',price:25}]},
-  {id:'bob',tag:'IN HONOR OF GRANDPA BOB',tagline:'His Favorite Slice. Her Sweetest Memory.',name:'Grandpa Bob’s German Chocolate Cake',img:'german',
-   desc:'Grandpa Bob absolutely loved Ambria’s German chocolate cake, and he always wanted a HUGE slice! That memory lives on every time she bakes it.',
+   opts:[{k:'slice',label:'Slice',price:9.95},{k:'whole',label:'Whole pie',price:25}]},
+  {id:'bob',tag:'IN HONOR OF GRANDPA ROBERT',tagline:'His Favorite Slice. Her Sweetest Memory.',name:'Grandpa Robert’s German Chocolate Cake',img:'german',
+   desc:'Grandpa Robert absolutely loved Ambria’s German chocolate cake, and he always wanted a HUGE slice! That memory lives on every time she bakes it.',
    opts:[{k:'whole',label:'Whole cake',price:35}]}
 ];
 const CATS = [
-  {id:'whole',title:'Homemade Desserts',note:'Whole cakes and family favorites',items:[
+  {id:'whole',title:'Homemade Desserts',note:'Whole cakes',items:[
     {id:'cheesecake',name:'Cheesecake',desc:'Creamy, classic homemade cheesecake.',img:'cheesecake',opts:[{k:'whole',label:'Whole cheesecake',price:30}]},
-    {id:'redvelvet',name:'Red Velvet Cake',desc:'Moist red velvet layers with cream cheese frosting.',img:'redvelvet',opts:[{k:'whole',label:'Whole cake',price:35}]},
-    {id:'pudding',name:'Banana Pudding',desc:'Layers of vanilla pudding and wafers, made with or without bananas.',img:'pudding',opts:[{k:'with',label:'With bananas',price:6},{k:'without',label:'Without bananas',price:6}]}]},
+    {id:'redvelvet',name:'Red Velvet Cake',desc:'Moist red velvet layers with cream cheese frosting.',img:'redvelvet',opts:[{k:'whole',label:'Whole cake',price:35}]}]},
   {id:'slices',title:'Cake Slices',note:'$7 a slice',items:[
     {id:'s-german',name:'German Chocolate',desc:'A generous slice with coconut-pecan frosting.',img:'slice-german',opts:[{k:'slice',label:'Slice',price:7}]},
     {id:'s-redvelvet',name:'Red Velvet',desc:'Layered red velvet with cream cheese frosting.',img:'slice-redvelvet',opts:[{k:'slice',label:'Slice',price:7}]},
     {id:'s-strawberry',name:'Strawberry Cake',desc:'Strawberry cake topped with fresh berries.',img:'slice-strawberry',opts:[{k:'slice',label:'Slice',price:7}]},
     {id:'s-lemon',name:'Lemon Cake',desc:'Light lemon cake with lemon cream.',img:'slice-lemon',opts:[{k:'slice',label:'Slice',price:7}]}]},
-  {id:'cups',title:'Dessert Cups',note:'Grab-and-go favorites',items:[
-    {id:'c-pudding',name:'Banana Pudding Cup',desc:'Our banana pudding in a single-serve cup, topped with wafers.',img:'cup-banana',opts:[{k:'cup',label:'Cup',price:10}]}]},
+  {id:'cups',title:'Dessert Cups',note:'$6 each',items:[
+    {id:'c-pudding',name:'Banana Pudding Cup',desc:'Layers of vanilla pudding and wafers in a single-serve cup, made with or without bananas.',img:'cup-banana',opts:[{k:'with',label:'With bananas',price:6},{k:'without',label:'Without bananas',price:6}]}]},
   {id:'mini',title:'Mini Cakes',note:'$12 each',items:[
     {id:'m-chocolate',name:'Chocolate',desc:'Rich chocolate mini cake with piped chocolate frosting.',img:'mini-chocolate',opts:[{k:'mini',label:'Mini cake',price:12}]},
     {id:'m-shortcake',name:'Strawberry Shortcake',desc:'Sponge cake, whipped cream and fresh strawberries.',img:'mini-shortcake',opts:[{k:'mini',label:'Mini cake',price:12}]},
