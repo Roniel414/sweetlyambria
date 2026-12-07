@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--wine:#7A1F3D;--cream:#FFF8F3;--blush:#FBE9EC;--line:#EED9C4;--ink:#3A2228;--muted:#6B4A52;--gold:#7E5A12}
+:root{--wine:#8A6420;--cream:#FFF9F1;--blush:#F9E1E6;--line:#E9D6AE;--ink:#3E2E1F;--muted:#6E5A45;--gold:#8A6420;--gold-lt:#C9A14A}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif}
 a{color:var(--wine)}
@@ -23,7 +23,7 @@ img{max-width:100%}
 .eyebrow{margin:0;font-size:13px;letter-spacing:.18em;font-weight:700;color:var(--gold)}
 .btn{display:inline-block;background:var(--wine);color:#fff;text-decoration:none;padding:15px 26px;border-radius:999px;font-weight:700;border:2px solid var(--wine);cursor:pointer;font:inherit;font-weight:700}
 .btn.ghost{background:transparent;color:var(--wine)}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+header{background:var(--cream);border-bottom:2px solid var(--gold-lt);position:sticky;top:0;z-index:5}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:10px 24px;max-width:1200px;margin:0 auto}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Playfair Display',serif;font-weight:700;font-size:21px;color:var(--wine)}
 .brand img{width:52px;height:52px}
@@ -50,6 +50,12 @@ section{padding:64px 0}
 .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
 .tag{margin:0;font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.08em}
 .card h3{font-size:24px}.card h4{font-size:22px}
+.tl{margin:0;font-family:'Playfair Display',serif;font-style:italic;color:var(--muted);font-size:17px}
+.pr{font-weight:700;margin-left:6px}
+.flav{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:10px 18px}
+.flav legend{font-weight:700;padding:0 6px}
+.flav label{display:flex;align-items:center;gap:6px;font-size:15px;min-height:32px}
+.flav input{width:18px;height:18px;accent-color:var(--gold)}
 .desc{margin:0;font-size:15px;line-height:1.55;flex-grow:1}
 .price{font-weight:700}.price small{font-weight:400;color:var(--muted)}
 .row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:6px}
@@ -65,13 +71,13 @@ section{padding:64px 0}
 .cat-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:2px solid var(--line);padding-bottom:10px;margin-bottom:20px}
 .cat-head h3{font-size:30px}.cat-head span{font-size:14px;color:var(--muted)}
 .cat .card{background:var(--cream)}
-.soon{margin-top:44px;border-radius:20px;background:var(--wine);color:var(--cream);padding:32px;text-align:center}
-.soon h3{color:var(--cream);font-size:32px;margin:6px 0}
+.soon{margin-top:44px;border-radius:20px;background:var(--blush);border:2px solid var(--gold-lt);color:var(--ink);padding:32px;text-align:center}
+.soon h3{font-size:32px;margin:6px 0}
 .soon p{margin:0;font-size:17px}
 .order{background:var(--blush)}
 .order .wrap{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
 .panel{background:#fff;border-radius:20px;padding:30px;flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:18px}
-.summary{flex:1 1 320px;border:2px solid var(--line);background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px;position:sticky;top:90px}
+.summary{flex:1 1 320px;border:2px solid var(--gold-lt);background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px;position:sticky;top:90px}
 .fields{display:flex;flex-wrap:wrap;gap:16px}
 label.f{flex:1 1 220px;display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:14px}
 input,textarea{font:inherit;height:48px;padding:0 12px;border:1px solid #D9BFA8;border-radius:10px;background:var(--cream);color:var(--ink)}
@@ -79,6 +85,7 @@ textarea{height:auto;padding:12px;resize:vertical}
 .pills{display:flex;gap:12px;flex-wrap:wrap}
 .pills label{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border:2px solid #D9BFA8;border-radius:999px;font-weight:700;cursor:pointer}
 .pills input{height:auto;accent-color:var(--wine)}
+.line b{white-space:nowrap}
 .line{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-bottom:1px dashed var(--line);padding-bottom:10px}
 .total{display:flex;justify-content:space-between;font-size:18px;font-weight:700;color:var(--wine)}
 .fine{margin:0;font-size:13px;color:var(--muted);line-height:1.5}
@@ -88,9 +95,9 @@ textarea{height:auto;padding:12px;resize:vertical}
 .story .wrap{max-width:820px;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center}
 .story p{margin:0;font-size:18px;line-height:1.7}
 .sig{font-family:'Playfair Display',serif;font-style:italic;font-size:24px;color:var(--wine)}
-footer{background:var(--wine);color:var(--cream);padding:40px 0}
+footer{background:var(--blush);color:var(--ink);padding:40px 0;border-top:3px solid var(--gold-lt)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;font-size:15px}
-footer a{color:var(--cream)}
+footer a{color:var(--gold)}
 footer div{display:flex;flex-direction:column;gap:6px}
 [hidden]{display:none!important}
 @media (max-width:700px){.links a:not(.btn){display:none}.nav{flex-wrap:nowrap;padding:8px 16px}.brand{font-size:18px}.brand img{width:40px;height:40px}.links .btn{padding:10px 14px;font-size:14px}.summary{position:static}section{padding:48px 0}.cat{scroll-margin-top:70px}}
@@ -124,6 +131,7 @@ footer div{display:flex;flex-direction:column;gap:6px}
 <section id="legacy" class="legacy">
 <div class="wrap">
 <div class="center"><p class="eyebrow">THE FAMILY LEGACY COLLECTION</p><h2>Recipes Passed Down. Love Baked In.</h2></div>
+<p style="max-width:760px;margin:0 auto 28px;text-align:center;font-size:17px;line-height:1.7">Some of our sweetest recipes come from the people who mean the most to us. This collection honors four special grandparents whose love, traditions and recipes shaped Ambria’s baking. They’re no longer here, but their love lives on in every bite.</p>
 <div class="grid" id="legacy-grid"></div>
 </div>
 </section>
@@ -133,7 +141,7 @@ footer div{display:flex;flex-direction:column;gap:6px}
 <div class="center"><p class="eyebrow">THE MENU</p><h2>Something sweet for every celebration</h2></div>
 <div class="jump" id="jump"></div>
 <div id="cats"></div>
-<div class="soon"><p class="eyebrow" style="color:#F2D9A0">COMING SOON</p><h3>Seasonal Treats</h3><p>Stay tuned for delicious, homemade seasonal favorites and sweet surprises!</p></div>
+<div class="soon"><p class="eyebrow">COMING SOON</p><h3>Seasonal Treats</h3><p>Stay tuned for delicious, homemade seasonal favorites and sweet surprises!</p></div>
 </div>
 </section>
 
@@ -146,7 +154,7 @@ footer div{display:flex;flex-direction:column;gap:6px}
 <div><p style="margin:0 0 8px;font-weight:700">How would you like it?</p>
 <div class="pills"><label><input type="radio" name="fulfillment" value="Pickup" checked> Pickup</label><label><input type="radio" name="fulfillment" value="Local delivery"> Local delivery</label></div></div>
 <div class="fields">
-<label class="f">Date needed (at least 4–5 days out)<input type="date" name="date_needed" id="date" required></label>
+<label class="f">Date needed (please allow 4–5 days)<input type="date" name="date_needed" id="date" required><span id="rush" hidden style="font-size:13px;color:#A3122E;font-weight:700">Less than 4 days away: this is a rush order and a rush fee may apply.</span></label>
 <label class="f">Occasion<input type="text" name="occasion" placeholder="Birthday, holiday, just because…"></label>
 </div>
 <div class="fields">
@@ -171,8 +179,10 @@ footer div{display:flex;flex-direction:column;gap:6px}
 <h3 style="font-size:24px">Your order</h3>
 <p class="fine" id="empty" style="font-size:15px">Nothing yet. Tap + on any dessert to add it.</p>
 <div id="lines" style="display:flex;flex-direction:column;gap:10px"></div>
-<div class="total"><span>Estimated total</span><span id="total">Confirmed by text</span></div>
+<div class="total"><span>Estimated total</span><span id="total">$0</span></div>
+<p class="fine" id="deposit" style="font-weight:700;color:var(--gold)"></p>
 <p class="fine">A 25% non-refundable deposit is due to confirm your order. The remaining balance is due before delivery or at pickup. We accept all major credit cards, Apple Pay, Google Pay and Cash App through Square, plus Zelle to 682-842-4629 or sweetlyambria@gmail.com.</p>
+<p class="fine"><b>Good to know:</b> Gift packaging is available for an additional fee. Local delivery is quoted by distance. Orders need 4–5 days; rush orders may be possible for an added fee.</p>
 <label class="agree"><input type="checkbox" id="agree" form="form" name="deposit_agreement" value="Agreed: 25% deposit is non-refundable">I understand the 25% deposit is non-refundable.</label>
 <p class="err" id="err" hidden></p>
 <button type="submit" form="form" class="btn" id="send">Send order request</button>
@@ -202,74 +212,77 @@ footer div{display:flex;flex-direction:column;gap:6px}
 </footer>
 
 <script>
-// ===== PRICES: fill these in (numbers only, e.g. 35 or 4.50). Leave '' to show "Price coming soon". =====
-const PRICES = {
-  stella: '', bea: '', eddie: '', bob: '',
-  cheesecake: '', pudding: '', redvelvet: '',
-  's-german': '', 's-redvelvet': '', 's-strawberry': '', 's-lemon': '',
-  'c-pudding': '',
-  'm-chocolate': '', 'm-shortcake': '', 'm-redvelvet': '', 'm-lemon': '',
-  cookies: ''
-};
-// Formspree form ID (from formspree.io/f/XXXXXXXX)
+// Formspree form ID (formspree.io/f/XXXX)
 const FORMSPREE_ID = 'mgayeqbo';
-
+// Prices: edit the numbers here. Use null for "priced by text".
 const LEGACY = [
-  {id:'stella',tag:'IN HONOR OF GRANDMA STELLA',name:'Grandma Stella’s Pound Cake',desc:'Grandma Stella’s beloved pound cake, made exactly the way she taught me. A reminder that the sweetest memories never fade.',unit:'whole cake',img:'pound'},
-  {id:'bea',tag:'IN HONOR OF MOMMA BEA',name:'Momma Bea’s Famous Sweet Potato Pie',desc:'Momma Bea’s sweet potato pie carries the warmth of family and the comfort of tradition in every slice.',unit:'whole pie',img:'pie'},
-  {id:'eddie',tag:'IN HONOR OF PAPA EDDIE',name:'Papa Eddie’s Egg Custard Pie',desc:'Papa Eddie’s egg custard was made with love and will forever be a sweet reminder of him. Every bite keeps his memory alive.',unit:'whole pie',img:'eddie'},
-  {id:'bob',tag:'IN HONOR OF GRANDPA BOB',name:'Grandpa Bob’s German Chocolate Cake',desc:'Grandpa Bob’s German chocolate cake was a family favorite, filled with love and tradition. A sweet taste of the memories we’ll always hold dear.',unit:'whole cake',img:'german'}
+  {id:'stella',tag:'IN HONOR OF GRANDMA STELLA',tagline:'Her Love Lives On in Every Slice.',name:'Grandma Stella’s Pound Cake',img:'pound',
+   desc:'Grandma Stella taught Ambria how to make her beloved pound cake, passing down a recipe filled with love and memories. Today Ambria keeps the tradition going and shares a little of her love with every slice.',
+   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole cake',price:null}]},
+  {id:'bea',tag:'IN HONOR OF MOMMA BEA',tagline:'Made from Her Heart. Shared with Love.',name:'Momma Bea’s Famous Sweet Potato Pie',img:'pie',
+   desc:'Grandma Beatrice, lovingly known as Momma Bea, taught Ambria how to make her famous sweet potato pie. It celebrates the warmth of family and the love that carries from one generation to the next.',
+   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole pie',price:25}]},
+  {id:'eddie',tag:'IN HONOR OF PAPA EDDIE',tagline:'A Family Favorite. A Legacy of Love.',name:'Papa Eddie’s Egg Custard Pie',img:'eddie',
+   desc:'Papa Eddie made a custard pie the whole family raved about, and he taught Ambria how to make it. Every creamy slice is a sweet reminder of him and the love he shared.',
+   opts:[{k:'slice',label:'Slice',price:7},{k:'whole',label:'Whole pie',price:25}]},
+  {id:'bob',tag:'IN HONOR OF GRANDPA BOB',tagline:'His Favorite Slice. Her Sweetest Memory.',name:'Grandpa Bob’s German Chocolate Cake',img:'german',
+   desc:'Grandpa Bob absolutely loved Ambria’s German chocolate cake, and he always wanted a HUGE slice! That memory lives on every time she bakes it.',
+   opts:[{k:'whole',label:'Whole cake',price:35}]}
 ];
 const CATS = [
-  {id:'whole',title:'Homemade Desserts',note:'Our family recipes are in the Family Legacy Collection above',items:[
-    {id:'cheesecake',name:'Cheesecake',desc:'Creamy, classic homemade cheesecake.',unit:'whole cake',img:'cheesecake'},
-    {id:'pudding',name:'Banana Pudding',desc:'Layers of vanilla pudding and wafers, made with or without bananas.',unit:'pan',img:'pudding',vars:['With bananas','Without bananas']},
-    {id:'redvelvet',name:'Red Velvet Cake',desc:'Moist red velvet layers with cream cheese frosting.',unit:'whole cake',img:'redvelvet'}]},
-  {id:'slices',title:'Individual Cake Slices',note:'Perfect for one, or a few',items:[
-    {id:'s-german',name:'German Chocolate',desc:'A generous slice with coconut-pecan frosting.',unit:'slice',img:'slice-german'},
-    {id:'s-redvelvet',name:'Red Velvet',desc:'Layered red velvet with cream cheese frosting.',unit:'slice',img:'slice-redvelvet'},
-    {id:'s-strawberry',name:'Strawberry Cake',desc:'Strawberry cake topped with fresh berries.',unit:'slice',img:'slice-strawberry'},
-    {id:'s-lemon',name:'Lemon Cake',desc:'Light lemon cake with lemon cream.',unit:'slice',img:'slice-lemon'}]},
+  {id:'whole',title:'Homemade Desserts',note:'Whole cakes and family favorites',items:[
+    {id:'cheesecake',name:'Cheesecake',desc:'Creamy, classic homemade cheesecake.',img:'cheesecake',opts:[{k:'whole',label:'Whole cheesecake',price:28}]},
+    {id:'redvelvet',name:'Red Velvet Cake',desc:'Moist red velvet layers with cream cheese frosting.',img:'redvelvet',opts:[{k:'whole',label:'Whole cake',price:35}]},
+    {id:'pudding',name:'Banana Pudding',desc:'Layers of vanilla pudding and wafers, made with or without bananas.',img:'pudding',opts:[{k:'with',label:'With bananas',price:6},{k:'without',label:'Without bananas',price:6}]}]},
+  {id:'slices',title:'Cake Slices',note:'$7 a slice',items:[
+    {id:'s-german',name:'German Chocolate',desc:'A generous slice with coconut-pecan frosting.',img:'slice-german',opts:[{k:'slice',label:'Slice',price:7}]},
+    {id:'s-redvelvet',name:'Red Velvet',desc:'Layered red velvet with cream cheese frosting.',img:'slice-redvelvet',opts:[{k:'slice',label:'Slice',price:7}]},
+    {id:'s-strawberry',name:'Strawberry Cake',desc:'Strawberry cake topped with fresh berries.',img:'slice-strawberry',opts:[{k:'slice',label:'Slice',price:7}]},
+    {id:'s-lemon',name:'Lemon Cake',desc:'Light lemon cake with lemon cream.',img:'slice-lemon',opts:[{k:'slice',label:'Slice',price:7}]}]},
   {id:'cups',title:'Dessert Cups',note:'Grab-and-go favorites',items:[
-    {id:'c-pudding',name:'Banana Pudding Cup',desc:'Our banana pudding in a single-serve cup, topped with wafers.',unit:'cup',img:'cup-banana'}]},
-  {id:'mini',title:'Mini Cakes',note:'Little cakes, big flavor',items:[
-    {id:'m-chocolate',name:'Chocolate',desc:'Rich chocolate mini cake with piped chocolate frosting.',unit:'mini cake',img:'mini-chocolate'},
-    {id:'m-shortcake',name:'Strawberry Shortcake',desc:'Sponge cake, whipped cream and fresh strawberries.',unit:'mini cake',img:'mini-shortcake'},
-    {id:'m-redvelvet',name:'Red Velvet',desc:'Red velvet topped with cream cheese frosting.',unit:'mini cake',img:'mini-redvelvet'},
-    {id:'m-lemon',name:'Lemon',desc:'Layered lemon mini cake with lemon buttercream.',unit:'mini cake',img:'mini-lemon'}]},
-  {id:'cookies',title:'Homemade Cookies',note:'Mix and match by the dozen',items:[
-    {id:'cookies',name:'Homemade Cookies',desc:'Fresh-baked by the dozen. Pick your flavors below.',unit:'dozen',img:'cookies2',wide:true,vars:['Chocolate Chip','Sugar','Double Chocolate','Strawberry Shortcake','Peanut Butter']}]}
+    {id:'c-pudding',name:'Banana Pudding Cup',desc:'Our banana pudding in a single-serve cup, topped with wafers.',img:'cup-banana',opts:[{k:'cup',label:'Cup',price:10}]}]},
+  {id:'mini',title:'Mini Cakes',note:'$12 each',items:[
+    {id:'m-chocolate',name:'Chocolate',desc:'Rich chocolate mini cake with piped chocolate frosting.',img:'mini-chocolate',opts:[{k:'mini',label:'Mini cake',price:12}]},
+    {id:'m-shortcake',name:'Strawberry Shortcake',desc:'Sponge cake, whipped cream and fresh strawberries.',img:'mini-shortcake',opts:[{k:'mini',label:'Mini cake',price:12}]},
+    {id:'m-redvelvet',name:'Red Velvet',desc:'Red velvet topped with cream cheese frosting.',img:'mini-redvelvet',opts:[{k:'mini',label:'Mini cake',price:12}]},
+    {id:'m-lemon',name:'Lemon',desc:'Layered lemon mini cake with lemon buttercream.',img:'mini-lemon',opts:[{k:'mini',label:'Mini cake',price:12}]}]},
+  {id:'cookies',title:'Homemade Cookies',note:'Mix and match flavors',items:[
+    {id:'cookies',name:'Homemade Cookies',desc:'Pick your size, then check the flavors you want. Mix and match is welcome.',img:'cookies2',wide:true,
+     flavors:['Chocolate Chip','Sugar','Double Chocolate','Strawberry Shortcake','Peanut Butter'],
+     opts:[{k:'single',label:'Single cookie',price:3.5},{k:'half',label:'Half dozen',price:15},{k:'dozen',label:'Dozen',price:22}]}]}
 ];
 
-const qty = {}; const names = {}; const priceOf = {};
+const qty = {}, names = {}, prices = {};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const money = n => '$' + (Math.round(n * 100) / 100).toFixed(2);
-function priceLabel(id){ const p = PRICES[id]; return p === '' || p == null ? 'Price coming soon' : money(+p); }
-function stepper(key, label, full){
-  names[key] = full;
-  return `<div class="row"><span>${esc(label)}</span><div class="step"><button type="button" data-k="${key}" data-d="-1" aria-label="Remove one ${esc(full)}">−</button><b id="q-${key}">0</b><button type="button" class="add" data-k="${key}" data-d="1" aria-label="Add one ${esc(full)}">+</button></div></div>`;
+const money = n => '$' + (Number.isInteger(n) ? n : n.toFixed(2));
+function rows(m){
+  return m.opts.map(o => {
+    const key = m.id + '-' + o.k; names[key] = m.name + (m.opts.length > 1 || o.k === 'whole' ? ' (' + o.label.toLowerCase() + ')' : ''); prices[key] = o.price;
+    return `<div class="row"><span>${esc(o.label)} <b class="pr">${o.price == null ? 'price by text' : money(o.price)}</b></span><div class="step"><button type="button" data-k="${key}" data-d="-1" aria-label="Remove one ${esc(names[key])}">−</button><b id="q-${key}">0</b><button type="button" class="add" data-k="${key}" data-d="1" aria-label="Add one ${esc(names[key])}">+</button></div></div>`;
+  }).join('');
 }
 function card(m, legacy){
-  priceOf[m.id] = PRICES[m.id];
-  const rows = m.vars ? m.vars.map((v, i) => { const k = m.id + '-' + i; priceOf[k] = PRICES[m.id]; return stepper(k, v, m.name + ' – ' + v); }).join('') : stepper(m.id, 'Quantity', m.name);
-  return `<article class="card${m.wide ? ' wide' : ''}"><img class="pic" src="${m.img}.jpg" alt="${esc(m.name)}" loading="lazy"><div class="body">${legacy ? `<p class="tag">${m.tag}</p><h3>${esc(m.name)}</h3>` : `<h4>${esc(m.name)}</h4>`}<p class="desc">${esc(m.desc)}</p><span class="price">${priceLabel(m.id)} <small>/ ${m.unit}</small></span>${rows}</div></article>`;
+  const fl = m.flavors ? `<fieldset class="flav"><legend>Flavors</legend>${m.flavors.map(f => `<label><input type="checkbox" form="form" name="cookie_flavors" value="${esc(f)}"> ${esc(f)}</label>`).join('')}</fieldset>` : '';
+  return `<article class="card${m.wide ? ' wide' : ''}"><img class="pic" src="${m.img}.jpg" alt="${esc(m.name)}" loading="lazy"><div class="body">${legacy ? `<p class="tag">${m.tag}</p><h3>${esc(m.name)}</h3><p class="tl">${esc(m.tagline)}</p>` : `<h4>${esc(m.name)}</h4>`}<p class="desc">${esc(m.desc)}</p>${rows(m)}${fl}</div></article>`;
 }
 document.getElementById('legacy-grid').innerHTML = LEGACY.map(m => card(m, true)).join('');
 document.getElementById('jump').innerHTML = CATS.map(c => `<a href="#cat-${c.id}">${c.title}</a>`).join('');
 document.getElementById('cats').innerHTML = CATS.map(c => `<div class="cat" id="cat-${c.id}"><div class="cat-head"><h3>${c.title}</h3><span>${c.note}</span></div><div class="grid">${c.items.map(m => card(m)).join('')}</div></div>`).join('');
 
-function unitPrice(k){ const p = priceOf[k]; return p === '' || p == null ? null : +p; }
 function render(){
   const keys = Object.keys(qty).filter(k => qty[k] > 0);
-  let count = 0, total = 0, allPriced = true;
+  let count = 0, total = 0, unpriced = false;
   document.getElementById('lines').innerHTML = keys.map(k => {
-    count += qty[k]; const u = unitPrice(k);
-    if (u == null) allPriced = false; else total += u * qty[k];
-    return `<div class="line"><span>${qty[k]} × ${esc(names[k])}</span><b>${u == null ? '' : money(u * qty[k])}</b></div>`;
+    count += qty[k]; const u = prices[k];
+    if (u == null) unpriced = true; else total += u * qty[k];
+    return `<div class="line"><span>${qty[k]} × ${esc(names[k])}</span><b>${u == null ? 'by text' : money(u * qty[k])}</b></div>`;
   }).join('');
   document.getElementById('count').textContent = count;
   document.getElementById('empty').hidden = count > 0;
-  document.getElementById('total').textContent = count && allPriced ? money(total) + ' (deposit ' + money(total * 0.25) + ')' : 'Confirmed by text';
+  const t = document.getElementById('total'), dep = document.getElementById('deposit');
+  if (!count) { t.textContent = '$0'; dep.textContent = ''; return; }
+  t.textContent = money(Math.round(total * 100) / 100) + (unpriced ? ' + items priced by text' : '');
+  dep.textContent = '25% deposit: ' + money(Math.round(total * 25) / 100) + (unpriced ? ' (plus deposit on items priced by text)' : '');
 }
 document.addEventListener('click', e => {
   const b = e.target.closest('button[data-k]'); if (!b) return;
@@ -277,8 +290,11 @@ document.addEventListener('click', e => {
   document.getElementById('q-' + k).textContent = qty[k]; render();
 });
 
-const d = new Date(Date.now() + 4 * 86400000);
-document.getElementById('date').min = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const iso = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const dateEl = document.getElementById('date'), rush = document.getElementById('rush');
+dateEl.min = iso(new Date(Date.now() + 86400000));
+const standard = iso(new Date(Date.now() + 4 * 86400000));
+dateEl.addEventListener('change', () => { rush.hidden = !dateEl.value || dateEl.value >= standard; });
 document.querySelectorAll('input[name=fulfillment]').forEach(r => r.addEventListener('change', () => {
   document.getElementById('addr').hidden = document.querySelector('input[name=fulfillment]:checked').value !== 'Local delivery';
 }));
@@ -290,21 +306,18 @@ form.addEventListener('submit', async e => {
   e.preventDefault(); err.hidden = true;
   const keys = Object.keys(qty).filter(k => qty[k] > 0);
   if (!keys.length) return fail('Please add at least one dessert to your order.');
+  if (keys.some(k => k.startsWith('cookies-')) && !form.querySelector('input[name=cookie_flavors]:checked')) return fail('Please check at least one cookie flavor.');
   if (!F('name').value.trim() || !F('phone').value.trim()) return fail('Please enter your name and phone number.');
   if (!F('date_needed').value) return fail('Please pick the date you need your order.');
-  if (F('date_needed').value < F('date_needed').min) return fail('Orders need at least 4–5 days. Please pick a later date.');
   if (form.querySelector('input[name=fulfillment]:checked').value === 'Local delivery' && !F('delivery_address').value.trim()) return fail('Please enter your delivery address.');
   if (!document.getElementById('agree').checked) return fail('Please check the box to agree to the non-refundable deposit.');
   const fd = new FormData(form);
-  fd.append('order', keys.map(k => qty[k] + ' x ' + names[k]).join('\n'));
+  fd.set('cookie_flavors', [...form.querySelectorAll('input[name=cookie_flavors]:checked')].map(x => x.value).join(', '));
+  fd.append('order', keys.map(k => qty[k] + ' x ' + names[k] + (prices[k] == null ? ' (price by text)' : ' @ ' + money(prices[k]))).join('\n'));
   fd.append('estimated_total', document.getElementById('total').textContent);
+  fd.append('deposit_due', document.getElementById('deposit').textContent);
+  if (F('date_needed').value < standard) fd.append('rush_order', 'YES - less than 4 days notice');
   fd.append('_subject', 'New Sweetly Ambria order: ' + F('name').value.trim() + ' for ' + F('date_needed').value);
-  if (FORMSPREE_ID === 'FORMSPREE_ID') {
-    const body = [...fd.entries()].filter(([k]) => k[0] !== '_').map(([k, v]) => k.replace(/_/g, ' ') + ': ' + v).join('\n');
-    location.href = 'mailto:sweetlyambria@gmail.com?subject=' + encodeURIComponent(fd.get('_subject')) + '&body=' + encodeURIComponent(body);
-    document.getElementById('form-fields').hidden = true; document.getElementById('thanks').hidden = false; send.hidden = true;
-    return;
-  }
   send.disabled = true; send.textContent = 'Sending…';
   try {
     const r = await fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: fd, headers: { Accept: 'application/json' } });
