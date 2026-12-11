@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sweetly Ambria | Homemade Desserts in Mansfield, Grand Prairie &amp; Arlington, TX</title>
-<meta name="description" content="Homemade pound cakes, sweet potato pies, cheesecake, banana pudding, mini cakes and cookies. Family recipes baked by Ambria. Order 4–5 days ahead.">
+<meta name="description" content="Homemade pound cakes, sweet potato pies, cheesecake, banana pudding, and mini cakes. Family recipes baked by Ambria. Order 4–5 days ahead.">
 <meta property="og:title" content="Sweetly Ambria | Every Bite Made Sweeter">
 <meta property="og:description" content="Family recipes. Homemade desserts. Order 4–5 days ahead.">
 <meta property="og:image" content="https://sweetlyambria.com/logo.png">
@@ -249,11 +249,7 @@ const CATS = [
     {id:'m-chocolate',name:'Chocolate',desc:'Rich chocolate mini cake with piped chocolate frosting.',img:'mini-chocolate',opts:[{k:'mini',label:'Mini cake',price:12}]},
     {id:'m-shortcake',name:'Strawberry Shortcake',desc:'Sponge cake, whipped cream and fresh strawberries.',img:'mini-shortcake',opts:[{k:'mini',label:'Mini cake',price:12}]},
     {id:'m-redvelvet',name:'Red Velvet',desc:'Red velvet topped with cream cheese frosting.',img:'mini-redvelvet',opts:[{k:'mini',label:'Mini cake',price:12}]},
-    {id:'m-lemon',name:'Lemon',desc:'Layered lemon mini cake with lemon buttercream.',img:'mini-lemon',opts:[{k:'mini',label:'Mini cake',price:12}]}]},
-  {id:'cookies',title:'Homemade Cookies',note:'Mix and match flavors',items:[
-    {id:'cookies',name:'Homemade Cookies',desc:'Pick your size, then check the flavors you want. Mix and match is welcome.',img:'cookies2',wide:true,
-     flavors:['Chocolate Chip','Sugar','Double Chocolate','Strawberry Shortcake','Peanut Butter'],
-     opts:[{k:'single',label:'Single cookie',price:3.5},{k:'half',label:'Half dozen',price:15},{k:'dozen',label:'Dozen',price:22}]}]}
+    {id:'m-lemon',name:'Lemon',desc:'Layered lemon mini cake with lemon buttercream.',img:'mini-lemon',opts:[{k:'mini',label:'Mini cake',price:12}]}]}
 ];
 
 const qty = {}, names = {}, prices = {};
@@ -310,13 +306,11 @@ form.addEventListener('submit', async e => {
   e.preventDefault(); err.hidden = true;
   const keys = Object.keys(qty).filter(k => qty[k] > 0);
   if (!keys.length) return fail('Please add at least one dessert to your order.');
-  if (keys.some(k => k.startsWith('cookies-')) && !document.querySelector('input[name=cookie_flavors]:checked')) return fail('Please check at least one cookie flavor.');
   if (!F('name').value.trim() || !F('phone').value.trim()) return fail('Please enter your name and phone number.');
   if (!F('date_needed').value) return fail('Please pick the date you need your order.');
   if (form.querySelector('input[name=fulfillment]:checked').value === 'Local delivery' && !F('delivery_address').value.trim()) return fail('Please enter your delivery address.');
   if (!document.getElementById('agree').checked) return fail('Please check the box to agree to the non-refundable deposit.');
   const fd = new FormData(form);
-  fd.set('cookie_flavors', [...document.querySelectorAll('input[name=cookie_flavors]:checked')].map(x => x.value).join(', '));
   fd.append('order', keys.map(k => qty[k] + ' x ' + names[k] + (prices[k] == null ? ' (price by text)' : ' @ ' + money(prices[k]))).join('\n'));
   fd.append('estimated_total', document.getElementById('total').textContent);
   fd.append('deposit_due', document.getElementById('deposit').textContent);
