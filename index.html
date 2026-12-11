@@ -47,6 +47,9 @@ section{padding:64px 0}
 .legacy .card .pic{height:300px}
 .card.wide{flex:1 1 100%;max-width:820px;margin:0 auto}
 .card.wide .pic{height:auto}
+.card .ph{background:radial-gradient(circle at 30% 25%,#fff 0,var(--blush) 60%);display:flex;flex-direction:column;align-items:center;justify-content:center;border-bottom:1px solid var(--line)}
+.card .ph span{font-family:'Playfair Display',Georgia,serif;font-size:30px;color:var(--gold);font-style:italic}
+.card .ph small{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--muted);margin-top:6px}
 .body{padding:20px;display:flex;flex-direction:column;gap:8px;flex-grow:1}
 .tag{margin:0;font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.08em}
 .card h3{font-size:24px}.card h4{font-size:22px}
@@ -244,7 +247,10 @@ const CATS = [
     {id:'s-strawberry',name:'Strawberry Cake',desc:'Strawberry cake topped with fresh berries.',img:'slice-strawberry',opts:[{k:'slice',label:'Slice',price:7}]},
     {id:'s-lemon',name:'Lemon Cake',desc:'Light lemon cake with lemon cream.',img:'slice-lemon',opts:[{k:'slice',label:'Slice',price:7}]}]},
   {id:'cups',title:'Dessert Cups',note:'$6 each',items:[
-    {id:'c-pudding',name:'Banana Pudding Cup',desc:'Layers of vanilla pudding and wafers in a single-serve cup, made with or without bananas.',img:'cup-banana',opts:[{k:'with',label:'With bananas',price:6},{k:'without',label:'Without bananas',price:6}]}]},
+    {id:'c-pudding',name:'Banana Pudding Cup',desc:'Layers of vanilla pudding and wafers in a single-serve cup, made with or without bananas.',img:'cup-banana',opts:[{k:'with',label:'With bananas',price:6},{k:'without',label:'Without bananas',price:6}]},
+    {id:'c-redvelvet',name:'Red Velvet Cup',desc:'Red velvet cake layered with cream cheese frosting in a single-serve cup.',opts:[{k:'cup',label:'Dessert cup',price:6}]},
+    {id:'c-biscoff',name:'Biscoff Cup',desc:'Creamy layers with crushed Biscoff cookies and cookie butter in a single-serve cup.',opts:[{k:'cup',label:'Dessert cup',price:6}]},
+    {id:'c-strawberry',name:'Strawberry Cup',desc:'Fresh strawberries layered with cream in a single-serve cup.',opts:[{k:'cup',label:'Dessert cup',price:6}]}]},
   {id:'mini',title:'Mini Cakes',note:'$12 each',items:[
     {id:'m-chocolate',name:'Chocolate',desc:'Rich chocolate mini cake with piped chocolate frosting.',img:'mini-chocolate',opts:[{k:'mini',label:'Mini cake',price:12}]},
     {id:'m-shortcake',name:'Strawberry Shortcake',desc:'Sponge cake, whipped cream and fresh strawberries.',img:'mini-shortcake',opts:[{k:'mini',label:'Mini cake',price:12}]},
@@ -263,7 +269,7 @@ function rows(m){
 }
 function card(m, legacy){
   const fl = m.flavors ? `<fieldset class="flav"><legend>Flavors</legend>${m.flavors.map(f => `<label><input type="checkbox" form="form" name="cookie_flavors" value="${esc(f)}"> ${esc(f)}</label>`).join('')}</fieldset>` : '';
-  return `<article class="card${m.wide ? ' wide' : ''}"><img class="pic" src="${m.img}.jpg" alt="${esc(m.name)}" loading="lazy"><div class="body">${legacy ? `<p class="tag">${m.tag}</p><h3>${esc(m.name)}</h3><p class="tl">${esc(m.tagline)}</p>` : `<h4>${esc(m.name)}</h4>`}<p class="desc">${esc(m.desc)}</p>${rows(m)}${fl}</div></article>`;
+  return `<article class="card${m.wide ? ' wide' : ''}">${m.img ? `<img class="pic" src="${m.img}.jpg" alt="${esc(m.name)}" loading="lazy">` : `<div class="pic ph"><span>${esc(m.name.replace(/ Cup$/,""))}</span><small>Dessert cup</small></div>`}<div class="body">${legacy ? `<p class="tag">${m.tag}</p><h3>${esc(m.name)}</h3><p class="tl">${esc(m.tagline)}</p>` : `<h4>${esc(m.name)}</h4>`}<p class="desc">${esc(m.desc)}</p>${rows(m)}${fl}</div></article>`;
 }
 document.getElementById('legacy-grid').innerHTML = LEGACY.map(m => card(m, true)).join('');
 document.getElementById('jump').innerHTML = CATS.map(c => `<a href="#cat-${c.id}">${c.title}</a>`).join('');
